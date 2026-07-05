@@ -621,24 +621,25 @@ h3 {
 
 .about {
   display: grid;
-  grid-template-columns: 1.08fr 0.92fr;
+  grid-template-columns: 0.95fr 0.85fr 0.95fr;
   color: var(--white);
   background: var(--black);
+  border-block: 1px solid rgba(255, 255, 255, 0.16);
 }
 
 .about > img {
   width: 100%;
   height: 100%;
-  min-height: 520px;
+  min-height: clamp(320px, 34vw, 520px);
   object-fit: cover;
-  filter: grayscale(1) contrast(1.08) brightness(0.74);
+  filter: grayscale(1) contrast(1.08) brightness(0.68);
 }
 
 .about-copy {
   display: grid;
   align-content: center;
-  padding: clamp(42px, 7vw, 90px);
-  border-left: 1px solid rgba(255, 255, 255, 0.14);
+  padding: clamp(34px, 5vw, 72px);
+  border-inline: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .about-copy p:not(.eyebrow) {
@@ -957,6 +958,7 @@ input:focus {
 
   .about-copy {
     border-left: 0;
+    border-right: 0;
     border-top: 1px solid rgba(255, 255, 255, 0.14);
   }
 

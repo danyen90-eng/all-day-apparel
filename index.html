@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ALL DAY Apparel</title>
+    <meta
+      name="description"
+      content="Premium black and white landing page for ALL DAY apparel."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="ALL DAY home">ALL DAY</a>
+      <nav aria-label="Primary navigation">
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#signup">Drop List</a>
+      </nav>
+      <button class="cart-button" type="button" aria-label="Open cart">
+        Bag <span id="cartCount">0</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <img
+          src="./assets/hero-campaign.png"
+          alt="Model wearing monochrome ALL DAY apparel in a concrete studio"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Uniforms for the everyday</p>
+          <h1>ALL DAY</h1>
+          <p>
+            Premium essentials cut for long hours, late nights, and the quiet
+            confidence of getting dressed once.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#shop">Shop New Arrivals</a>
+            <a class="button button-light" href="#about">Our Fabric</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Brand promises">
+        <span>Heavyweight Cotton</span>
+        <span>Relaxed Fit</span>
+        <span>Monochrome Staples</span>
+        <span>Small Batch Drops</span>
+      </section>
+
+      <section id="shop" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Latest drop</p>
+          <h2>Built around the pieces you reach for first.</h2>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <a class="product-image" href="#signup" aria-label="View Heavy Hoodie">
+              <img src="./assets/hoodie.png" alt="Black heavyweight hoodie" />
+              <span>Best Seller</span>
+            </a>
+            <div class="product-info">
+              <div>
+                <h3>Heavy Hoodie</h3>
+                <p>Washed black</p>
+              </div>
+              <strong>$118</strong>
+            </div>
+            <button class="quick-add" type="button">Quick Add</button>
+          </article>
+
+          <article class="product-card">
+            <a class="product-image" href="#signup" aria-label="View Daily Tee">
+              <img src="./assets/tee.png" alt="White heavyweight t-shirt" />
+              <span>Core</span>
+            </a>
+            <div class="product-info">
+              <div>
+                <h3>Daily Tee</h3>
+                <p>Optic white</p>
+              </div>
+              <strong>$54</strong>
+            </div>
+            <button class="quick-add" type="button">Quick Add</button>
+          </article>
+
+          <article class="product-card">
+            <a class="product-image" href="#signup" aria-label="View Straight Sweatpant">
+              <img src="./assets/pant.png" alt="Black straight-leg sweatpant" />
+              <span>New</span>
+            </a>
+            <div class="product-info">
+              <div>
+                <h3>Straight Sweatpant</h3>
+                <p>Deep black</p>
+              </div>
+              <strong>$98</strong>
+            </div>
+            <button class="quick-add" type="button">Quick Add</button>
+          </article>
+
+          <article class="product-card">
+            <a class="product-image" href="#signup" aria-label="View Nylon Cap">
+              <img src="./assets/cap.png" alt="Black nylon six-panel cap" />
+              <span>Limited</span>
+            </a>
+            <div class="product-info">
+              <div>
+                <h3>Nylon Cap</h3>
+                <p>Black</p>
+              </div>
+              <strong>$42</strong>
+            </div>
+            <button class="quick-add" type="button">Quick Add</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div class="about-copy">
+          <p class="eyebrow">About ALL DAY</p>
+          <h2>Quiet clothes with an unreasonable standard for feel.</h2>
+          <p>
+            ALL DAY makes heavyweight essentials in a strict black and white
+            palette. Every piece is designed to layer cleanly, hold shape, and
+            look intentional without asking for attention.
+          </p>
+        </div>
+        <div class="about-stats" aria-label="Product details">
+          <div>
+            <span>01</span>
+            <strong>Dense, soft-hand fabrics</strong>
+          </div>
+          <div>
+            <span>02</span>
+            <strong>Relaxed silhouettes</strong>
+          </div>
+          <div>
+            <span>03</span>
+            <strong>Seasonless small runs</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="signup" class="signup">
+        <div>
+          <p class="eyebrow">Drop list</p>
+          <h2>Get first access before the next run sells through.</h2>
+        </div>
+        <form id="signupForm" class="signup-form">
+          <label for="email">Email address</label>
+          <div class="signup-row">
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            <button class="button button-dark" type="submit">Join</button>
+          </div>
+          <p id="signupMessage" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <span>ALL DAY</span>
+      <span>Premium essentials. Black and white only.</span>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "all-day-apparel-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A premium black-and-white Shopify-style landing page for ALL DAY apparel.",
+  "scripts": {
+    "dev": "python3 -m http.server 8766",
+    "start": "python3 -m http.server 8766"
+  },
+  "keywords": [
+    "apparel",
+    "landing-page",
+    "shopify",
+    "static-site"
+  ],
+  "author": "",
+  "license": "UNLICENSED"
+}

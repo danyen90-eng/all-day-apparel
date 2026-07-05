@@ -206,8 +206,7 @@ input {
   background: var(--black);
 }
 
-.hero picture,
-.hero picture img,
+.hero-media,
 .hero-overlay {
   position: absolute;
   inset: 0;
@@ -215,15 +214,30 @@ input {
   height: 100%;
 }
 
-.hero picture img {
+.hero-media {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.hero-media img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
-  object-position: 67% 34%;
+  object-position: center 34%;
   filter: grayscale(1) contrast(1.1) brightness(0.72);
+}
+
+.hero-media img:first-child {
+  object-position: center 30%;
+}
+
+.hero-media img:last-child {
+  object-position: center 38%;
 }
 
 .hero-overlay {
   background:
-    linear-gradient(90deg, rgba(0, 0, 0, 0.92), rgba(0, 0, 0, 0.58) 45%, rgba(0, 0, 0, 0.22)),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.94), rgba(0, 0, 0, 0.64) 42%, rgba(0, 0, 0, 0.28)),
     linear-gradient(0deg, rgba(0, 0, 0, 0.42), transparent 58%);
 }
 
@@ -365,12 +379,12 @@ h3 {
 }
 
 .benefits article {
-  min-height: 72px;
+  min-height: 82px;
   display: grid;
   grid-template-columns: 42px 1fr;
   align-content: center;
   column-gap: 14px;
-  padding: 16px clamp(16px, 3vw, 46px);
+  padding: 18px clamp(16px, 3vw, 46px);
   background: var(--black);
 }
 
@@ -408,12 +422,13 @@ h3 {
 
 .collection-card {
   position: relative;
-  min-height: 315px;
+  min-height: clamp(270px, 32vw, 420px);
   display: grid;
   align-items: center;
   overflow: hidden;
   color: var(--white);
   background: var(--black);
+  border-top: 1px solid var(--white);
 }
 
 .collection-card img {
@@ -422,7 +437,7 @@ h3 {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: grayscale(1) contrast(1.08) brightness(0.56);
+  filter: grayscale(1) contrast(1.08) brightness(0.5);
 }
 
 .collection-card div {
@@ -434,7 +449,7 @@ h3 {
 
 .collection-card h2 {
   margin-bottom: 24px;
-  font-size: clamp(2rem, 4vw, 4.2rem);
+  font-size: clamp(2.1rem, 4.5vw, 4.6rem);
 }
 
 .section,
@@ -725,12 +740,13 @@ h3 {
 
 .standard {
   background: var(--white);
+  padding-top: clamp(52px, 6vw, 86px);
 }
 
 .standard-grid {
   display: grid;
   grid-template-columns: 1.35fr repeat(4, 1fr);
-  gap: 8px;
+  gap: 10px;
 }
 
 .standard-grid img {
@@ -878,8 +894,16 @@ input:focus {
     min-height: 78vh;
   }
 
-  .hero picture img {
-    object-position: center 30%;
+  .hero-media {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-media img:last-child {
+    display: none;
+  }
+
+  .hero-media img:first-child {
+    object-position: center 28%;
   }
 
   .hero-content {
@@ -911,11 +935,19 @@ input:focus {
     grid-template-columns: 1fr;
   }
 
+  .benefits article {
+    min-height: 78px;
+  }
+
   .collection-card,
   .about > img,
   .discipline-band img,
   .lifestyle-images img {
     min-height: 320px;
+  }
+
+  .standard-grid {
+    gap: 8px;
   }
 
   .section,

@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div class="announcement">Free shipping on orders over $100 AUD</div>
+    <div class="announcement">ALL DAY / Built Daily.</div>
 
     <header class="site-header">
       <a class="brand" href="#top" aria-label="ALL DAY home">
@@ -19,9 +19,9 @@
       </a>
       <nav aria-label="Primary navigation">
         <a href="#shop">Shop</a>
-        <a href="#story">Story</a>
-        <a href="#lifestyle">Lifestyle</a>
-        <a href="#why">Why ALL DAY</a>
+        <a href="#collections">Men</a>
+        <a href="#collections">Women</a>
+        <a href="#story">About</a>
         <a href="#signup">Join</a>
       </nav>
       <div class="header-actions" aria-label="Store actions">
@@ -33,17 +33,14 @@
 
     <main id="top">
       <section class="hero">
-        <picture>
-          <source srcset="./assets/mens-vertical.jpg" media="(max-width: 720px)" />
-          <img
-            src="./assets/mens-vertical.jpg"
-            alt="ALL DAY black training apparel campaign"
-          />
-        </picture>
+        <div class="hero-media" aria-hidden="true">
+          <img src="./assets/mens-vertical.jpg" alt="" />
+          <img src="./assets/women-action.jpg" alt="" />
+        </div>
         <div class="hero-overlay"></div>
         <div class="hero-content">
           <p class="eyebrow">ALL DAY / Built Daily.</p>
-          <h1>Built Daily.</h1>
+          <h1>For Those Who Show Up.</h1>
           <p>
             Premium black and white apparel for people who train, work hard,
             build themselves, and show up every day.
@@ -54,10 +51,52 @@
         </div>
       </section>
 
+      <section class="benefits" aria-label="ALL DAY values">
+        <article>
+          <span aria-hidden="true">01</span>
+          <strong>Built Daily</strong>
+          <p>Small actions. Every day.</p>
+        </article>
+        <article>
+          <span aria-hidden="true">02</span>
+          <strong>Premium Quality</strong>
+          <p>Built to last. Made to move.</p>
+        </article>
+        <article>
+          <span aria-hidden="true">03</span>
+          <strong>Minimal Uniform</strong>
+          <p>Black and white essentials.</p>
+        </article>
+        <article>
+          <span aria-hidden="true">04</span>
+          <strong>No Shortcuts</strong>
+          <p>Discipline over hype.</p>
+        </article>
+      </section>
+
+      <section id="collections" class="collections" aria-label="Shop collections">
+        <article class="collection-card">
+          <img src="./assets/mens-vertical.jpg" alt="Men's ALL DAY collection" />
+          <div>
+            <p class="eyebrow">Designed for performance</p>
+            <h2>Men's Collection</h2>
+            <a class="button button-light" href="#shop">Shop Men</a>
+          </div>
+        </article>
+        <article class="collection-card">
+          <img src="./assets/women-action.jpg" alt="Women's ALL DAY collection" />
+          <div>
+            <p class="eyebrow">Designed for everyday</p>
+            <h2>Women's Collection</h2>
+            <a class="button button-light" href="#shop">Shop Women</a>
+          </div>
+        </article>
+      </section>
+
       <section id="shop" class="section">
         <div class="section-heading">
           <p class="section-label">Featured products</p>
-          <h2>Built Daily Essentials</h2>
+          <h2>New In</h2>
           <p>Premium staples for training, work, business and everyday discipline.</p>
         </div>
 
@@ -183,6 +222,20 @@
             <h3>Premium Minimalism</h3>
             <p>Clean black and white pieces designed to move with your day.</p>
           </article>
+        </div>
+      </section>
+
+      <section class="standard" aria-label="The ALL DAY standard">
+        <div class="section-heading">
+          <p class="section-label">The ALL DAY Standard</p>
+          <h2>Different paths. Same mindset.</h2>
+        </div>
+        <div class="standard-grid">
+          <img src="./assets/mens-vertical.jpg" alt="Men's ALL DAY black tee and cap" />
+          <img src="./assets/women-action.jpg" alt="Women's ALL DAY gym outfit" />
+          <img src="./assets/no-excuses-back.jpg" alt="No excuses no days off ALL DAY back print" />
+          <img src="./assets/discipline-wall.jpg" alt="Discipline today freedom tomorrow wall" />
+          <img src="./assets/discipline-poster.jpg" alt="ALL DAY discipline poster" />
         </div>
       </section>
 

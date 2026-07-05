@@ -6,80 +6,112 @@
     <title>ALL DAY Apparel</title>
     <meta
       name="description"
-      content="Premium black and white landing page for ALL DAY apparel."
+      content="Premium black and white Shopify-style landing page for ALL DAY apparel."
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <div class="announcement">Free shipping on orders over $100 AUD</div>
+
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="ALL DAY home">ALL DAY</a>
+      <a class="brand" href="#top" aria-label="ALL DAY home">
+        <img src="./assets/all-day-logo.jpg" alt="ALL DAY" />
+      </a>
       <nav aria-label="Primary navigation">
         <a href="#shop">Shop</a>
-        <a href="#shop">New In</a>
-        <a href="#shop">Best Sellers</a>
+        <a href="#men">Men</a>
+        <a href="#women">Women</a>
         <a href="#about">About</a>
-        <a href="#signup">Drop List</a>
+        <a href="#signup">Contact</a>
       </nav>
-      <button class="cart-button" type="button" aria-label="Open cart">
-        Bag <span id="cartCount">0</span>
-      </button>
+      <div class="header-actions" aria-label="Store actions">
+        <button class="icon-button search-icon" type="button" aria-label="Search"></button>
+        <button class="icon-button account-icon" type="button" aria-label="Account"></button>
+        <button class="cart-button" type="button" aria-label="Open cart">
+          Bag <span id="cartCount">0</span>
+        </button>
+      </div>
     </header>
 
     <main id="top">
       <section class="hero">
-        <img
-          src="./assets/hero-campaign.png"
-          alt="Model wearing monochrome ALL DAY apparel in a concrete studio"
-        />
+        <picture>
+          <source srcset="./assets/mens-hero.jpg" media="(max-width: 720px)" />
+          <img
+            src="./assets/mens-hero.jpg"
+            alt="ALL DAY black training apparel campaign"
+          />
+        </picture>
         <div class="hero-overlay"></div>
         <div class="hero-content">
-          <p class="eyebrow">Premium training essentials</p>
+          <p class="eyebrow">Built daily</p>
           <h1>For Those Who Show Up.</h1>
           <p>
-            Premium apparel inspired by discipline, consistency, and daily
-            progress.
+            Premium apparel inspired by discipline, consistency and daily
+            progress. Built Daily.
           </p>
           <div class="hero-actions">
             <a class="button button-light" href="#shop">Shop ALL DAY</a>
+          </div>
+          <div class="social-proof" aria-label="Customer proof">
+            <span></span><span></span><span></span>
+            <strong>Join 12,000+ others choosing discipline daily.</strong>
           </div>
         </div>
       </section>
 
       <section class="benefits" aria-label="Brand promises">
         <article>
-          <span aria-hidden="true">01</span>
+          <span aria-hidden="true">✓</span>
           <strong>Built Daily</strong>
-          <p>Small actions. Every day.</p>
+          <p>Small actions. Big results.</p>
         </article>
         <article>
-          <span aria-hidden="true">02</span>
+          <span aria-hidden="true">◇</span>
           <strong>Premium Quality</strong>
           <p>Built to last. Made to move.</p>
         </article>
         <article>
-          <span aria-hidden="true">03</span>
+          <span aria-hidden="true">◎</span>
           <strong>Australian Owned</strong>
           <p>Proudly based in Sydney.</p>
         </article>
         <article>
-          <span aria-hidden="true">04</span>
+          <span aria-hidden="true">▱</span>
           <strong>Fast Shipping</strong>
           <p>Australia wide.</p>
         </article>
       </section>
 
+      <section class="collections" aria-label="Shop collections">
+        <article id="men" class="collection-card">
+          <img src="./assets/mens-hero.jpg" alt="Men's ALL DAY collection" />
+          <div>
+            <p class="eyebrow">Designed for performance</p>
+            <h2>Men's Collection</h2>
+            <a class="button button-light" href="#shop">Shop Men</a>
+          </div>
+        </article>
+        <article id="women" class="collection-card">
+          <img src="./assets/women-hero.jpg" alt="Women's ALL DAY collection" />
+          <div>
+            <p class="eyebrow">Designed for everyday</p>
+            <h2>Women's Collection</h2>
+            <a class="button button-light" href="#shop">Shop Women</a>
+          </div>
+        </article>
+      </section>
+
       <section id="shop" class="section">
         <div class="section-heading">
-          <p class="eyebrow">Latest drop</p>
           <h2>New In</h2>
           <p>Elevated staples for everyday performance.</p>
         </div>
 
         <div class="product-grid">
           <article class="product-card">
-            <a class="product-image product-logo" href="#signup" aria-label="View ALL DAY Oversized Tee Black">
-              <img src="./assets/hoodie.png" alt="Black heavyweight hoodie" />
+            <a class="product-image" href="#signup" aria-label="View ALL DAY Oversized Tee Black">
+              <img src="./assets/black-tee-flat.jpg" alt="Black ALL DAY oversized tee" />
               <span>Best Seller</span>
             </a>
             <div class="product-info">
@@ -93,8 +125,8 @@
           </article>
 
           <article class="product-card">
-            <a class="product-image product-logo light-logo" href="#signup" aria-label="View ALL DAY Oversized Tee White">
-              <img src="./assets/tee.png" alt="White heavyweight t-shirt" />
+            <a class="product-image" href="#signup" aria-label="View ALL DAY Oversized Tee White">
+              <img src="./assets/white-tee-back.jpg" alt="White ALL DAY oversized tee" />
               <span>Core</span>
             </a>
             <div class="product-info">
@@ -108,23 +140,23 @@
           </article>
 
           <article class="product-card">
-            <a class="product-image product-logo" href="#signup" aria-label="View ALL DAY Performance Singlet Black">
-              <img src="./assets/pant.png" alt="Black straight-leg sweatpant" />
-              <span>New</span>
+            <a class="product-image" href="#signup" aria-label="View ALL DAY Women's Crop Black">
+              <img src="./assets/women-racerback.jpg" alt="White ALL DAY racerback training top" />
+              <span>Women</span>
             </a>
             <div class="product-info">
               <div>
-                <h3>ALL DAY Performance Singlet - Black</h3>
-                <p>$59.95 AUD</p>
+                <h3>ALL DAY Racerback - White</h3>
+                <p>$49.95 AUD</p>
               </div>
-              <strong>●</strong>
+              <strong>○</strong>
             </div>
             <button class="quick-add" type="button">Quick Add</button>
           </article>
 
           <article class="product-card">
-            <a class="product-image product-logo" href="#signup" aria-label="View ALL DAY Cap Black">
-              <img src="./assets/cap.png" alt="Black nylon six-panel cap" />
+            <a class="product-image focus-cap" href="#signup" aria-label="View ALL DAY Cap Black">
+              <img src="./assets/reference-collage.jpg" alt="Black ALL DAY cap" />
               <span>Limited</span>
             </a>
             <div class="product-info">
@@ -141,50 +173,79 @@
       </section>
 
       <section id="about" class="about">
-        <div class="about-image">
-          <img src="./assets/hero-campaign.png" alt="Athletic monochrome ALL DAY campaign" />
-        </div>
+        <img src="./assets/campaign-grid.jpg" alt="ALL DAY training campaign collage" />
         <div class="about-copy">
           <p class="eyebrow">Our story</p>
           <h2>Built Different.</h2>
           <p>
-            ALL DAY is more than apparel. It is a mindset. We exist for the ones
-            who choose discipline over motivation. The ones who show up when it
-            is hard. The ones who keep building a better tomorrow.
+            Discipline does not care who you are. It is for the early risers and
+            the late grinders. The ones who choose progress over comfort. The
+            ones who show up when it is hard.
+          </p>
+          <p>
+            We do not do this for motivation. We do it for the version of us we
+            are becoming. ALL DAY.
           </p>
           <a class="button button-light" href="#signup">Our Story</a>
         </div>
       </section>
 
-      <section class="gallery" aria-label="ALL DAY campaign gallery">
-        <span>@ALLDAYCO.AU</span>
-        <div>
-          <img src="./assets/hoodie.png" alt="ALL DAY black apparel detail" />
-          <img src="./assets/tee.png" alt="ALL DAY white apparel detail" />
-          <img src="./assets/cap.png" alt="ALL DAY cap detail" />
-          <img src="./assets/pant.png" alt="ALL DAY black apparel product" />
+      <section class="standard" aria-label="The ALL DAY standard">
+        <div class="section-heading">
+          <h2>The ALL DAY Standard</h2>
+          <p>Different paths. Same mindset.</p>
+        </div>
+        <div class="standard-grid">
+          <img src="./assets/reference-collage.jpg" alt="ALL DAY apparel collage" />
+          <img src="./assets/women-hero.jpg" alt="Women's ALL DAY training outfit" />
+          <img src="./assets/campaign-grid.jpg" alt="ALL DAY campaign grid" />
+          <img src="./assets/seated-look.jpg" alt="Men's ALL DAY black tee and cap" />
+          <img src="./assets/white-tee-back.jpg" alt="White ALL DAY back print tee" />
         </div>
       </section>
 
       <section id="signup" class="signup">
         <div>
-          <p class="eyebrow">Drop list</p>
-          <h2>Get first access before the next run sells through.</h2>
+          <h2>Join The Movement</h2>
+          <p>Be first to access new drops, exclusive offers and ALL DAY releases.</p>
         </div>
         <form id="signupForm" class="signup-form">
           <label for="email">Email address</label>
           <div class="signup-row">
-            <input id="email" name="email" type="email" placeholder="you@example.com" required />
-            <button class="button button-dark" type="submit">Join</button>
+            <input id="email" name="email" type="email" placeholder="Enter your email" required />
+            <button class="button button-light" type="submit">Join</button>
           </div>
           <p id="signupMessage" role="status" aria-live="polite"></p>
         </form>
       </section>
     </main>
 
-    <footer>
-      <span>ALL DAY</span>
-      <span>Discipline. Consistency. Daily progress.</span>
+    <footer class="site-footer">
+      <div>
+        <img src="./assets/all-day-logo.jpg" alt="ALL DAY" />
+        <p>Built Daily. For those who show up.</p>
+      </div>
+      <nav aria-label="Footer shop links">
+        <strong>Shop</strong>
+        <a href="#men">Men</a>
+        <a href="#women">Women</a>
+        <a href="#shop">New In</a>
+        <a href="#shop">Best Sellers</a>
+      </nav>
+      <nav aria-label="Footer about links">
+        <strong>About</strong>
+        <a href="#about">Our Story</a>
+        <a href="#about">Built Different</a>
+        <a href="#signup">Reviews</a>
+      </nav>
+      <nav aria-label="Footer help links">
+        <strong>Help</strong>
+        <a href="#signup">Shipping</a>
+        <a href="#signup">Returns</a>
+        <a href="#signup">FAQ</a>
+        <a href="#signup">Contact</a>
+      </nav>
+      <p>© 2026 ALL DAY<br />Sydney, Australia.</p>
     </footer>
 
     <script src="./script.js"></script>

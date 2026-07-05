@@ -5,8 +5,11 @@ A premium black-and-white Shopify-style landing page for ALL DAY apparel.
 ## Features
 
 - Strong editorial hero section
+- Announcement bar and black storefront header
+- Benefit strip inspired by gym-apparel storefronts
 - Responsive product grid
 - About/brand story section
+- Campaign gallery rail
 - Email signup interaction
 - Quick-add cart count behavior
 - Local image assets, no external dependencies

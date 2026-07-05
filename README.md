@@ -9,6 +9,8 @@ A premium black-and-white Shopify-style landing page for ALL DAY apparel.
 - Benefit strip inspired by gym-apparel storefronts
 - Responsive product grid
 - About/brand story section
+- Why ALL DAY section
+- Lifestyle section
 - Campaign gallery rail
 - Supplied ALL DAY campaign photos and logo used as local assets
 - Discipline poster, wall statement, and product-detail references integrated
@@ -22,10 +24,12 @@ A premium black-and-white Shopify-style landing page for ALL DAY apparel.
 .
 ├── assets/
 │   ├── cap.png
-│   ├── hero-campaign.png
-│   ├── hoodie.png
-│   ├── pant.png
-│   └── tee.png
+│   ├── discipline-poster.jpg
+│   ├── discipline-wall.jpg
+│   ├── mens-vertical.jpg
+│   ├── no-excuses-back.jpg
+│   ├── women-action.jpg
+│   └── ...
 ├── index.html
 ├── script.js
 └── styles.css

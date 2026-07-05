@@ -11,6 +11,7 @@ A premium black-and-white Shopify-style landing page for ALL DAY apparel.
 - About/brand story section
 - Campaign gallery rail
 - Supplied ALL DAY campaign photos and logo used as local assets
+- Discipline poster, wall statement, and product-detail references integrated
 - Email signup interaction
 - Quick-add cart count behavior
 - Local image assets, no external dependencies

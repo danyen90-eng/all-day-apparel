@@ -212,13 +212,13 @@ input {
 
 .hero picture img {
   object-fit: cover;
-  object-position: center;
+  object-position: center 34%;
   filter: grayscale(1) contrast(1.08) brightness(0.78);
 }
 
 .hero-overlay {
   background:
-    linear-gradient(90deg, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.46) 42%, rgba(0, 0, 0, 0.18)),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.92), rgba(0, 0, 0, 0.58) 45%, rgba(0, 0, 0, 0.22)),
     linear-gradient(0deg, rgba(0, 0, 0, 0.42), transparent 58%);
 }
 
@@ -537,6 +537,41 @@ h3 {
   background: var(--white);
 }
 
+.discipline-band {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.2fr);
+  color: var(--white);
+  background: var(--black);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.discipline-band img {
+  width: 100%;
+  height: 100%;
+  min-height: 440px;
+  object-fit: cover;
+  object-position: center;
+  filter: grayscale(1) contrast(1.08) brightness(0.78);
+}
+
+.discipline-band div {
+  display: grid;
+  align-content: center;
+  padding: clamp(34px, 7vw, 90px);
+}
+
+.discipline-band h2 {
+  max-width: 760px;
+  font-size: clamp(2.4rem, 6vw, 6.1rem);
+}
+
+.discipline-band p:not(.eyebrow) {
+  max-width: 540px;
+  color: rgba(255, 255, 255, 0.68);
+  line-height: 1.65;
+}
+
 .about {
   display: grid;
   grid-template-columns: 1.08fr 0.92fr;
@@ -549,7 +584,7 @@ h3 {
   height: 100%;
   min-height: 440px;
   object-fit: cover;
-  filter: grayscale(1) contrast(1.08) brightness(0.68);
+  filter: grayscale(1) contrast(1.08) brightness(0.74);
 }
 
 .about-copy {
@@ -736,6 +771,7 @@ input:focus {
   .collections,
   .product-grid,
   .about,
+  .discipline-band,
   .signup,
   .standard-grid,
   .site-footer {
@@ -747,7 +783,8 @@ input:focus {
   }
 
   .collection-card,
-  .about > img {
+  .about > img,
+  .discipline-band img {
     min-height: 300px;
   }
 

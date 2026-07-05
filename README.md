@@ -6,17 +6,16 @@ A premium black-and-white Shopify-style landing page for ALL DAY apparel.
 
 - Strong editorial hero section
 - Announcement bar and black storefront header
-- Benefit strip inspired by gym-apparel storefronts
 - Responsive product grid
 - About/brand story section
 - Why ALL DAY section
 - Lifestyle section
-- Campaign gallery rail
 - Supplied ALL DAY campaign photos and logo used as local assets
 - Discipline poster, wall statement, and product-detail references integrated
 - Email signup interaction
 - Quick-add cart count behavior
 - Local image assets, no external dependencies
+- Static prototype only: no checkout, payment, Shopify, or live ecommerce integration
 
 ## Project Structure
 
@@ -51,4 +50,4 @@ http://localhost:8766
 
 ## Notes
 
-This is a static storefront prototype. It is ready to adapt into Shopify theme sections, Liquid templates, or a framework build if needed.
+This is a static storefront prototype. Product cards are placeholders for design and planning. It is ready to adapt into Shopify theme sections, Liquid templates, or a framework build when the real store setup is ready.

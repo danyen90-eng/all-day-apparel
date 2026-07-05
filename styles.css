@@ -216,28 +216,20 @@ input {
 
 .hero-media {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
 }
 
 .hero-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 34%;
+  object-position: 62% 34%;
   filter: grayscale(1) contrast(1.1) brightness(0.72);
-}
-
-.hero-media img:first-child {
-  object-position: center 30%;
-}
-
-.hero-media img:last-child {
-  object-position: center 38%;
 }
 
 .hero-overlay {
   background:
-    linear-gradient(90deg, rgba(0, 0, 0, 0.94), rgba(0, 0, 0, 0.64) 42%, rgba(0, 0, 0, 0.28)),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.94), rgba(0, 0, 0, 0.58) 42%, rgba(0, 0, 0, 0.12)),
     linear-gradient(0deg, rgba(0, 0, 0, 0.42), transparent 58%);
 }
 
@@ -896,10 +888,6 @@ input:focus {
 
   .hero-media {
     grid-template-columns: 1fr;
-  }
-
-  .hero-media img:last-child {
-    display: none;
   }
 
   .hero-media img:first-child {

@@ -25,11 +25,28 @@
         <a href="#signup">Join</a>
       </nav>
       <div class="header-actions" aria-label="Store actions">
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="mobileNav"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
         <button class="cart-button" type="button" aria-label="Open cart">
           Bag <span id="cartCount">0</span>
         </button>
       </div>
     </header>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#shop">Shop</a>
+      <a href="#collections">Men</a>
+      <a href="#collections">Women</a>
+      <a href="#story">About</a>
+      <a href="#signup">Join</a>
+    </nav>
 
     <main id="top">
       <section class="hero">
@@ -37,7 +54,7 @@
           <img src="./assets/mens-campaign-primary.jpg" alt="" />
         </div>
         <div class="hero-overlay"></div>
-        <div class="hero-content">
+        <div class="hero-content reveal">
           <p class="eyebrow">ALL DAY / Built Daily.</p>
           <h1>For Those Who Show Up.</h1>
           <p>
@@ -51,22 +68,22 @@
       </section>
 
       <section class="benefits" aria-label="ALL DAY values">
-        <article>
+        <article class="reveal">
           <span aria-hidden="true">01</span>
           <strong>Built Daily</strong>
           <p>Small actions. Every day.</p>
         </article>
-        <article>
+        <article class="reveal">
           <span aria-hidden="true">02</span>
           <strong>Premium Quality</strong>
           <p>Built to last. Made to move.</p>
         </article>
-        <article>
+        <article class="reveal">
           <span aria-hidden="true">03</span>
           <strong>Australian Owned</strong>
           <p>Proudly based in Sydney.</p>
         </article>
-        <article>
+        <article class="reveal">
           <span aria-hidden="true">04</span>
           <strong>Fast Shipping</strong>
           <p>Australia wide.</p>
@@ -74,7 +91,7 @@
       </section>
 
       <section id="collections" class="collections" aria-label="Shop collections">
-        <article class="collection-card">
+        <article class="collection-card reveal">
           <img src="./assets/mens-campaign-primary.jpg" alt="Men's ALL DAY collection" />
           <div>
             <p class="eyebrow">Designed for performance</p>
@@ -82,7 +99,7 @@
             <a class="button button-light" href="#shop">Shop Men</a>
           </div>
         </article>
-        <article class="collection-card">
+        <article class="collection-card reveal">
           <img src="./assets/women-action.jpg" alt="Women's ALL DAY collection" />
           <div>
             <p class="eyebrow">Designed for everyday</p>
@@ -93,14 +110,14 @@
       </section>
 
       <section id="shop" class="section">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <p class="section-label">Featured products</p>
           <h2>New In</h2>
-          <p>Premium staples for training, work, business and everyday discipline.</p>
+          <p>Elevated staples for everyday performance.</p>
         </div>
 
         <div class="product-grid">
-          <article class="product-card">
+          <article class="product-card reveal">
             <a class="product-image" href="#signup" aria-label="View ALL DAY Oversized Tee Black">
               <img src="./assets/mens-campaign-primary.jpg" alt="Black ALL DAY oversized tee" />
             </a>
@@ -109,12 +126,14 @@
                 <h3>ALL DAY Oversized Tee - Black</h3>
                 <p>$59.95 AUD</p>
               </div>
-              <strong>●</strong>
+              <div class="swatches" aria-label="Available colours">
+                <span class="swatch swatch-black is-selected" title="Black"></span>
+              </div>
             </div>
             <button class="quick-add" type="button">Quick Add</button>
           </article>
 
-          <article class="product-card">
+          <article class="product-card reveal">
             <a class="product-image" href="#signup" aria-label="View ALL DAY Oversized Tee White">
               <img src="./assets/white-tee-back.jpg" alt="White ALL DAY oversized tee back print" />
             </a>
@@ -123,12 +142,15 @@
                 <h3>ALL DAY Oversized Tee - White</h3>
                 <p>$59.95 AUD</p>
               </div>
-              <strong>○ ●</strong>
+              <div class="swatches" aria-label="Available colours">
+                <span class="swatch swatch-white is-selected" title="White"></span>
+                <span class="swatch swatch-black" title="Black"></span>
+              </div>
             </div>
             <button class="quick-add" type="button">Quick Add</button>
           </article>
 
-          <article class="product-card">
+          <article class="product-card reveal">
             <a class="product-image" href="#signup" aria-label="View ALL DAY Performance Singlet Black">
               <img src="./assets/no-excuses-back.jpg" alt="Black ALL DAY no excuses back print singlet" />
             </a>
@@ -137,7 +159,9 @@
                 <h3>ALL DAY Performance Singlet - Black</h3>
                 <p>$59.95 AUD</p>
               </div>
-              <strong>●</strong>
+              <div class="swatches" aria-label="Available colours">
+                <span class="swatch swatch-black is-selected" title="Black"></span>
+              </div>
             </div>
             <button class="quick-add" type="button">Quick Add</button>
           </article>
@@ -149,8 +173,8 @@
       </section>
 
       <section id="story" class="about">
-        <img src="./assets/discipline-poster.jpg" alt="ALL DAY discipline training poster" />
-        <div class="about-copy">
+        <img class="reveal" src="./assets/discipline-poster.jpg" alt="ALL DAY discipline training poster" />
+        <div class="about-copy reveal">
           <p class="eyebrow">Brand story</p>
           <h2>Built Different.</h2>
           <p>
@@ -163,11 +187,11 @@
           </p>
           <a class="button button-light" href="#signup">Join The List</a>
         </div>
-        <img src="./assets/women-action.jpg" alt="ALL DAY lifestyle campaign by the coast" />
+        <img class="reveal" src="./assets/women-action.jpg" alt="ALL DAY lifestyle campaign by the coast" />
       </section>
 
       <section id="lifestyle" class="lifestyle-section" aria-label="ALL DAY lifestyle">
-        <div class="lifestyle-copy">
+        <div class="lifestyle-copy reveal">
           <p class="eyebrow">Lifestyle</p>
           <h2>Training is one part. Showing up is the whole thing.</h2>
           <p>
@@ -177,29 +201,29 @@
           </p>
         </div>
         <div class="lifestyle-images">
-          <img src="./assets/mens-campaign-primary.jpg" alt="ALL DAY men's black tee lifestyle shot" />
-          <img src="./assets/women-action.jpg" alt="ALL DAY women's black tee lifestyle shot" />
-          <img src="./assets/no-excuses-back.jpg" alt="ALL DAY no excuses back print lifestyle shot" />
+          <img class="reveal" src="./assets/mens-campaign-primary.jpg" alt="ALL DAY men's black tee lifestyle shot" />
+          <img class="reveal" src="./assets/women-action.jpg" alt="ALL DAY women's black tee lifestyle shot" />
+          <img class="reveal" src="./assets/no-excuses-back.jpg" alt="ALL DAY no excuses back print lifestyle shot" />
         </div>
       </section>
 
       <section id="why" class="why-section" aria-label="Why ALL DAY">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <p class="section-label">Why ALL DAY</p>
           <h2>Made for the ones who keep going.</h2>
         </div>
         <div class="why-grid">
-          <article>
+          <article class="reveal">
             <span>01</span>
             <h3>Discipline</h3>
             <p>For the days when motivation is gone, but the standard stays.</p>
           </article>
-          <article>
+          <article class="reveal">
             <span>02</span>
             <h3>Consistency</h3>
             <p>Built for repeat effort: training, work, business and life.</p>
           </article>
-          <article>
+          <article class="reveal">
             <span>03</span>
             <h3>Premium Minimalism</h3>
             <p>Clean black and white pieces designed to move with your day.</p>
@@ -208,25 +232,25 @@
       </section>
 
       <section class="standard" aria-label="The ALL DAY standard">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <p class="section-label">The ALL DAY Standard</p>
           <h2>Different paths. Same mindset.</h2>
         </div>
         <div class="standard-grid">
-          <img src="./assets/mens-campaign-primary.jpg" alt="Men's ALL DAY black tee and cap" />
-          <img src="./assets/women-action.jpg" alt="Women's ALL DAY gym outfit" />
-          <img src="./assets/no-excuses-back.jpg" alt="No excuses no days off ALL DAY back print" />
-          <img src="./assets/discipline-wall.jpg" alt="Discipline today freedom tomorrow wall" />
-          <img src="./assets/discipline-poster.jpg" alt="ALL DAY discipline poster" />
+          <img class="reveal" src="./assets/mens-campaign-primary.jpg" alt="Men's ALL DAY black tee and cap" />
+          <img class="reveal" src="./assets/women-action.jpg" alt="Women's ALL DAY gym outfit" />
+          <img class="reveal" src="./assets/no-excuses-back.jpg" alt="No excuses no days off ALL DAY back print" />
+          <img class="reveal" src="./assets/discipline-wall.jpg" alt="Discipline today freedom tomorrow wall" />
+          <img class="reveal" src="./assets/discipline-poster.jpg" alt="ALL DAY discipline poster" />
         </div>
       </section>
 
       <section id="signup" class="signup">
-        <div>
+        <div class="reveal">
           <h2>Join The Movement</h2>
           <p>Be first to access new drops, exclusive offers and ALL DAY releases.</p>
         </div>
-        <form id="signupForm" class="signup-form">
+        <form id="signupForm" class="signup-form reveal">
           <label for="email">Email address</label>
           <div class="signup-row">
             <input id="email" name="email" type="email" placeholder="Enter your email" required />

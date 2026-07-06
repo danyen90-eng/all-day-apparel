@@ -418,65 +418,6 @@ h3 {
   text-transform: uppercase;
 }
 
-.twin-hero {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1px;
-  background: rgba(255, 255, 255, 0.2);
-  border-block: 1px solid rgba(255, 255, 255, 0.16);
-}
-
-.twin-hero-card {
-  position: relative;
-  min-height: clamp(420px, 46vw, 620px);
-  display: flex;
-  align-items: flex-end;
-  overflow: hidden;
-  isolation: isolate;
-  color: var(--white);
-  background: var(--black);
-}
-
-.twin-hero-card img {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  filter: grayscale(1) contrast(1.08) brightness(0.72);
-  transform: scale(1.03);
-}
-
-.twin-hero-card:first-child img {
-  object-position: 52% 32%;
-}
-
-.twin-hero-card:last-child img {
-  object-position: 50% 34%;
-}
-
-.twin-hero-card::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background:
-    linear-gradient(0deg, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.2) 58%, rgba(0, 0, 0, 0.18)),
-    linear-gradient(90deg, rgba(0, 0, 0, 0.58), transparent 68%);
-}
-
-.twin-hero-card > div {
-  width: min(460px, 100%);
-  padding: clamp(28px, 4.2vw, 54px) var(--page-pad);
-}
-
-.twin-hero-card h2 {
-  max-width: 430px;
-  margin-bottom: 22px;
-  font-size: clamp(2.35rem, 4vw, 4.2rem);
-}
-
 .benefits {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1116,7 +1057,6 @@ input:focus {
   }
 
   .collections,
-  .twin-hero,
   .product-grid,
   .about,
   .discipline-band,
@@ -1127,27 +1067,6 @@ input:focus {
   .standard-grid,
   .site-footer {
     grid-template-columns: 1fr;
-  }
-
-  .twin-hero-card {
-    min-height: 430px;
-  }
-
-  .twin-hero-card:first-child img {
-    object-position: 50% 22%;
-  }
-
-  .twin-hero-card:last-child img {
-    object-position: 50% 28%;
-  }
-
-  .twin-hero-card > div {
-    padding: 34px 28px;
-  }
-
-  .twin-hero-card h2 {
-    max-width: 340px;
-    font-size: clamp(2.55rem, 13vw, 4.3rem);
   }
 
   .benefits {

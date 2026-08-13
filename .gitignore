@@ -6,3 +6,7 @@ build/
 .env
 .env.*
 *.log
+
+# Generated output — rebuild with `npm run content:build` and `npm run audit`
+site/
+report/

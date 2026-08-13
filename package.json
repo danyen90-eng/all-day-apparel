@@ -5,13 +5,19 @@
   "description": "A premium black-and-white Shopify-style landing page for ALL DAY apparel.",
   "scripts": {
     "dev": "python3 -m http.server 8766",
-    "start": "python3 -m http.server 8766"
+    "start": "python3 -m http.server 8766",
+    "audit": "node tools/audit/audit.mjs",
+    "audit:self": "node tools/audit/audit.mjs index.html --name \"ALL DAY Apparel\"",
+    "content:build": "node tools/content/generate.mjs --out site",
+    "content:serve": "python3 -m http.server 8767 --directory site"
   },
   "keywords": [
     "apparel",
     "landing-page",
     "shopify",
-    "static-site"
+    "static-site",
+    "ecommerce-audit",
+    "conversion"
   ],
   "author": "",
   "license": "UNLICENSED"
